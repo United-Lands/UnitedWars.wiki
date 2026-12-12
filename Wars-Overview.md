@@ -136,7 +136,7 @@ For war participants inside an active war zone:
 
 - **PvP is always on** between fighters in the war.
 - **Elytras and riptide tridents don't work.**
-- **Cooldowns:** ender pearls 15 seconds, wind charges 10 seconds, golden apples 15 seconds.
+- **Cooldowns:** ender pearls 15 seconds, wind charges 10 seconds, enchanted golden apples 2 minutes.
 - **Cobwebs** can be placed and broken anywhere in the zone, even without build permissions.
 - **Keep-inventory** from settlements doesn't apply in war zones.
 
